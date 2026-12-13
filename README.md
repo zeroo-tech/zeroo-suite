@@ -25,9 +25,3 @@ zeroo-tech 是我们自己做的一套视频物联底座。设备照常接进来
 
 链路是通的：设备 → 边缘 → 云端调度 → 客户端，任何一跳都能单独替换。
 
-## 联系我们
-
-- GitHub：[github.com/zeroo-tech](https://github.com/zeroo-tech)
-- 邮箱：qwc59465@gmail.com
-
-想一起接设备、写插件、或者只是聊聊架构，都欢迎提 issue 或直接发邮件。
