@@ -2,7 +2,7 @@
 
 **智能物联（AIoT）云边端一体化快速集成开发套件**
 
-![zeroo-tech 架构图](docs/assets/architecture.jpeg)
+![zeroo-tech 总览架构图](docs/assets/architecture.svg)
 
 ---
 
