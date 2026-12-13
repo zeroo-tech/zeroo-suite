@@ -20,8 +20,8 @@ zeroo-tech 是我们自己做的一套视频物联底座。设备照常接进来
 | --- | --- | --- |
 | **zeroo-web-server** | 云端 | 设备建模、通道管理、录像编排、鉴权、REST API（Go） |
 | **zeroo-media-fusion** | 边缘 | ZMS 流媒体分发、ZCS 录像存储、zero-agent 私有插件宿主 |
-| **zeroo client** | 多端 | Web 管理台、Windows 桌面客户端，预览 / 回放 / 云台 |
-| **zeroo smart device** | 端侧 | GB28181、ONVIF 摄像机，自研 IPC，边缘传感器 |
+| **zeroo-client** | 多端 | Web 管理台、Windows 桌面客户端，预览 / 回放 / 云台 |
+| **zeroo-smart-device** | 端侧 | GB28181、ONVIF 摄像机，自研 IPC，边缘传感器 |
 
 链路是通的：设备 → 边缘 → 云端调度 → 客户端，任何一跳都能单独替换。
 
