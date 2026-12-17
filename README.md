@@ -1,4 +1,4 @@
-# zeroo-tech
+# zeroo-suite
 
 **智能物联（AIoT）云边端一体化快速集成开发套件**
 
