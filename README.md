@@ -16,14 +16,17 @@
 
 4、让设备端、平台端、客户端可自闭环。
 
+5、让智能设备开发更简单。
+
 ## 有什么
 
 | 组件 | 在哪 | 干什么 |
 | --- | --- | --- |
-| **zeroo-web-server** | 云端 | 设备建模、通道管理、录像编排、鉴权、REST API（Go） |
-| **zeroo-media-fusion** | 边缘 | ZMS 流媒体分发、ZCS 录像存储 |
-| **zeroo-client** | 桌面端 | Windows/Linux 桌面客户端，预览 / 回放 / 云台 |
-| **zeroo-smart-device** | 设备 | GB28181、ONVIF 摄像机、自研 IPC、边缘传感器、SoC统一封装与抽象、图像智能统一封装与抽象 |
+| **zcloud** | 云端 | 智能家居、互联网直播、app入口 |
+| **zedge** | 边端 | 设备建模、通道管理、录像编排、鉴权、REST API（Go） |
+| **zdevice** | 设备 | GB28181、ONVIF 摄像机、自研 IPC、边缘传感器、SoC统一封装与抽象、图像智能统一封装与抽象 |
+| **zmedia-fusion** | 云、边、端共用 | ZMS 流媒体分发、ZCS 录像存储 |
+| **zclient** | 桌面端 | Windows/Linux 桌面客户端，预览 / 回放 / 云台 |
 
 链路是通的：设备 → 边缘 → 云端调度 → 客户端，任何一跳都能单独替换。
 
